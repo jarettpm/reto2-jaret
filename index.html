@@ -41,6 +41,17 @@ boton:hover {opacity: 0.8;}
 
 </style>
 <body>
-    
+    <div class="contenedor">
+        <h1>Elige un color de fondo</h1>
+        <button class="btn-rojo" onclick="cambiarColor('red')">Rojo</button>
+        <button class="btn-verde" onclick="cambiarColor('green')">Verde</button>
+        <button class="btn-amarillo" onclick="cambiarColor('yellow')">Amarillo</button>
+    </div>
+    <script>
+        // JavaScript: Función que cambia el color del body
+        function cambiarColor(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
 </body>
 </html>
